@@ -3,6 +3,7 @@ import { getI18n } from "@/locales/server";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import Image from "next/image";
+import BackButton from "../../components/back-button";
 
 type Props = {
     params: Promise<{ locale: string; slug: string }>
@@ -28,6 +29,8 @@ async function CharacterDetails({ params }: Props) {
 
     return (
         <article className="mx-auto max-w-2xl px-4 py-10 lg:max-w-4xl lg:px-8 lg:py-12">
+            <BackButton />
+
             <Image src={character.main} alt={name} width={800} height={1000} className="w-full h-auto border border-black" />
                 
             <dl className="mt-6 grid grid-cols-[90px_1fr] gap-2 border-y border-black py-3 sm:grid-cols-[110px_1fr] sm:gap-x-4 sm:gap-y-3 sm:py-4">
