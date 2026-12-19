@@ -1,8 +1,14 @@
 import Image from "next/image"
 import Link from "next/link"
 import { getI18n, getScopedI18n } from "@/locales/server"
+import { characters } from "@/data/characters";
 
-export default async function Home() {
+export default async function Home({
+  params,
+}: {
+  params: Promise<{ locale: string }>
+}) {
+  const { locale } = await params
   const t = await getI18n()
   {/*const scopedT = await getScopedI18n('')*/}
   return (
@@ -38,27 +44,16 @@ export default async function Home() {
 
       <aside id="characters" className="border-1 border-black space-y-3">
           <h2>Monsters</h2>
-          <article>
-            <Link href="">
-              <Image src="/characters/the_monster_in_cam.jpg" alt="The monster in cam" width={500} height={500} />
-              <h3>The monster in cam</h3>
-              <p>This is a previsual of a vengeful spirit.</p>
-            </Link>
-          </article>
-          <article>
-            <Link href="">
-              <Image src="/characters/the_death_dolls.jpg" alt="The deatb dolls" width={500} height={500} />
-              <h3>The death dolls</h3>
-              <p>This is a previsual of a ghost or a revenant.</p>
-            </Link>
-          </article>
-          <article>
-            <Link href="">
-              <Image src="/characters/the_corrupt_fire_clown.jpg" alt="The corrupt fire clown" width={500} height={500} />
-              <h3>The corrupt fire clown</h3>
-              <p>This is a previsual of a parasite.</p>
-            </Link>
-          </article>
+
+          {characters.map((character) => (
+            <article key={character.slug}>
+              <Link href={`/${locale}/characters/${character.slug}`}>
+                <Image src={character.thumbnails} alt={t(`characters.${character.slug}.name`)} width={500} height={500} />
+                <h3>{t(`characters.${character.slug}.name`)}</h3>
+                <p>{t(`characters.${character.slug}.description`)}</p>
+              </Link>
+            </article>
+          ))}
 
       </aside>
 
