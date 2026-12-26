@@ -5,7 +5,8 @@ export default {
     height: "Height",
     description: "Description",
     information: "Information",
-    sketches: "Sketches"
+    sketches: "Sketches",
+    about: "About",
   },
   characters: {
     "the-corrupt-fire-clown": {

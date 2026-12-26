@@ -5,29 +5,30 @@ export default {
     height: "Taille",
     description: "Description",
     information: "Information",
-    sketches: "Croquis"
+    sketches: "Croquis",
+    about: "À propos",
   },
   characters: {
     "the-corrupt-fire-clown": {
       name: "The Corrupt Fire Clown",
-      age: "53 yo",
+      age: "53 ans",
       height: "2.65 m",
-      description: "This is a previsual of a parasite.",
-      information: "corrupts every living creature around him to use them to fight (he needs to absorb them before), loves using his new toys since the first extermination of the parasite from « the circus meteor » incident, absorbs humans to grow and become stronger and smarter than before, his objective : corrupt the world"
+      description: "Ceci est un aperçu d'un parasite.",
+      information: "corrompt toutes les créatures vivantes autour de lui pour les utiliser au combat (il doit d'abord les absorber), adore utiliser ses nouveaux jouets depuis la première extermination du parasite de l'incident de « la météorite du cirque », absorbe des humains pour grandir et devenir plus fort et plus intelligent qu'avant, son objectif : corrompre le monde"
     },
     "the-death-dolls": {
       name: "The Death Dolls",
-      age: "25 yo",
+      age: "25 ans",
       height: "??? m",
-      description: "This is a previsual of a ghost or a revenant.",
-      information: "She uses Animals' and mostly Humans' skin, teeth, and eyes to sew them on herself to extend her size, she uses the rest of the body was used like as padding, look like he eat them, she was very aggressive; looks like she was protecting something... or someone..."
+      description: "Ceci est un aperçu d'un fantôme ou d'un revenant.",
+      information: "Elle utilise la peau, les dents et les yeux d'animaux et surtout d'humains pour les coudre sur elle afin d'agrandir sa taille, elle utilise le reste du corps comme rembourrage, on dirait qu'elle les mange, elle était très agressive ; on dirait qu'elle protégeait quelque chose... ou quelqu'un..."
     },
     "the-monster-in-cam": {
       name: "The Monster in cam",
-      age: "400+ yo",
+      age: "400+ ans",
       height: "3.6 m",
-      description: "This is a previsual of a vengeful spirit.",
-      information:"always crouches, moves in the vents, targets every living creature who approaches too close to his haunted territory to eat them, he mostly eats cats and dogs, he eats humans too (he dismembers his victims)"
+      description: "Ceci est un aperçu d'un esprit vengeur.",
+      information:"toujours accroupi, se déplace dans les conduits d'aération, cible toute créature vivante qui s'approche trop près de son territoire hanté pour la manger, il mange surtout des chats et des chiens, il mange aussi des humains (il démembre ses victimes)"
     }
   }
 } as const
